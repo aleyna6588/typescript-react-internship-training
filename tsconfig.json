@@ -1,0 +1,22 @@
+
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "module": "CommonJS",
+    "strict": true,
+    "skipLibCheck": true,
+    "noEmit": true
+  },
+  "include": [
+    "day1-basics/**/*.ts",
+    "day2-functions/**/*.ts",
+    "day3-interfaces/**/*.ts",
+    "day4-classes/**/*.ts",
+    "day5-type-narrowing/**/*.ts",
+    "day6-generics/**/*.ts"
+  ],
+  "exclude": [
+    "node_modules",
+    "day7-react"
+  ]
+}
