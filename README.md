@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 # TypeScript & React Development Training
 
@@ -100,3 +101,7 @@ Open the local URL displayed by Vite.
 
 **Training Project:** TypeScript and React Development  
 **Trainee:** Aleyna Sherin
+=======
+# typescript-react-internship-training
+Seven-module TypeScript and React development training project with practical exercises and a User Management Dashboard.
+>>>>>>> e472b664e20b82fe83576f99c7455be47c2853e9
